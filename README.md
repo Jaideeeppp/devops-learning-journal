@@ -67,5 +67,4 @@ For every topic, I aim to document:
 
 ## Goal
 
-Become capable of designing, automating, deploying, monitoring and troubleshooting real-world infrastructure and applications.# devops-learning-journal
-Daily documentation of my DevOps learning journey, practical exercises, commands, troubleshooting and projects.
+Become capable of designing, automating, deploying, monitoring and troubleshooting real-world infrastructure and applications.
