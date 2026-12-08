@@ -30,8 +30,8 @@ I believe in learning by doing: understanding concepts, practising them in a rea
 | Umask | Practised |
 | Special Permissions (SUID, SGID, Sticky Bit) | Completed |
 | Process Management | In Progress |
-| Networking | Upcoming |
 | Git and GitHub | Learning |
+| Networking | Upcoming |
 | Python for DevOps | Upcoming |
 | AWS | Upcoming |
 | Docker | Upcoming |
@@ -42,17 +42,38 @@ I believe in learning by doing: understanding concepts, practising them in a rea
 
 ## Repository Structure
 
-- `Linux/` – Linux concepts, commands, exercises and troubleshooting.
-- `Git-GitHub/` – Version control and Git practice.
-- `Python/` – Python programming and automation.
-- `Networking/` – Networking fundamentals and troubleshooting.
-- `AWS/` – AWS cloud services and infrastructure.
-- `Docker/` – Containerization.
-- `Terraform/` – Infrastructure as Code.
-- `Ansible/` – Configuration management.
-- `Jenkins-CICD/` – CI/CD pipelines.
-- `Monitoring/` – Monitoring, logging and reliability.
-- `Projects/` – End-to-end practical projects.
+```text
+devops-learning-journal/
+│
+├── README.md
+│
+├── Linux/
+│   ├── README.md
+│   └── Linux-Learning-Journal.md
+│
+├── Git-GitHub/
+├── Python/
+├── Networking/
+├── AWS/
+├── Docker/
+├── Terraform/
+├── Ansible/
+├── Jenkins-CICD/
+├── Monitoring/
+└── Projects/
+```
+
+- **Linux/** – Linux concepts, commands, practical exercises and troubleshooting.
+- **Git-GitHub/** – Version control and Git practice.
+- **Python/** – Python programming and automation.
+- **Networking/** – Networking fundamentals and troubleshooting.
+- **AWS/** – AWS cloud services and infrastructure.
+- **Docker/** – Containerization.
+- **Terraform/** – Infrastructure as Code.
+- **Ansible/** – Configuration management.
+- **Jenkins-CICD/** – CI/CD pipelines.
+- **Monitoring/** – Monitoring, logging and reliability.
+- **Projects/** – End-to-end practical projects.
 
 ## Learning Method
 
